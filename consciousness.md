@@ -30,7 +30,7 @@ Here I share some of the arguments[^1] that led to my own, "I don't know".
 [^1]: Nothing I say here is original. I'll try and provide references but the sources of some of the ideas expressed here are long gone. Also, AI contributed nothing to the actual writing of this piece. Wrestling with the text gives me the chance to think and organise my thoughts. And I have far too much fun to leave it to an agent.
 
 
-# Going back in history
+# Back to the past
 
 :::{pull-quote}
 Consciousness is at once the most familiar thing in the world and the most mysterious. There is nothing we know about more directly than consciousness, but it is far from clear how to reconcile it with everything else we know.
@@ -173,53 +173,7 @@ Self-awareness, a 'quality of experience', is present throughout the epic. It ju
 What is death but a loss of consciousness?
 :::
 
-```{figure} ./figures/flutes.jpg
-:alt: Bone flutes from around 40 000 BCE
-:width: 400px
-:align: left
-:class: bg-primary
 
-Bone flutes from around 40 000 BCE.
-```
-
-Why do music and visual art have such a profound effect on my psyche? But not poetry, another mystery. I, and many other mathematicians, find aesthetic satisfaction in elegant proofs. Proofs straight from *The Book*, as Paul Erdős[^11] called them.
-[^11]: The prolific Hungarian mathematician.
-
-:::{pull-quote}
-I have no idea why this might be so.
-:::
-
-I have a basic *understanding* of the mechanism of sound - vibrations in the air travelling as a wave to one's ear, stimulating the auditory cortex upon which further processing evokes an internal response in the listener. But, in the words of David Chalmers,
-> Why should this be accompanied by an *experience*? And why in particular should it be accompanied by 
-> *that* experience, with its characteristic rich tone and timbre?
->
->-- @1996chalmers
-
-The renowned German pianist, Wilhelm Kempff, expressed something of this mystery when he commented on Schubert's piano sonatas,
-> the immeasurable depths of Schubert's soul, offering nothing for the out and out virtuoso and
-> everything for those who find solace in music freed from all material concerns.
->
->-- [Wilhelm Kempff](https://www.gramophone.co.uk/content/features/schubert-the-50-greatest-recordings#Echobox=1793765608)
-
-And, I believe, one can hear this in his interpretation of Schubert.
-
-Consciousness is not preserved in archaeological records, but perhaps there are indirect indications. 
-Archaeological records for musical practice go back a long time, to at least 40 000 BCE, as the remains of ancient [flutes](https://www.sci.news/archaeology/article00343.html) show [@2012higham]. A possible [Neanderthal](https://www.nms.si/en/collections/highlights/343-Neanderthal-flute) flute goes back even further in time. There is no telling if there were older, more perishable instruments not preserved in the archaeological record. 
-
-These suggest two things. First, there is a genuine mystery associated with consciousness, something not explainable by present scientific theories. Second, consciousness, as we know it in humans, possibly goes back to the dawn of humankind. Consciousness, however, is not preserved in archaeological records, and when humans first became aware of themselves, and started thinking about this self, this inner experience, will never be known.
-
-Incidentally, I've made no attempt to define consciousness - it might not even be possible. Don't worry, I'll have more to say later on. For now, what you experience as consciousness is perfectly fine.
-
-If we want to dig deeper into this thing we know so well, and yet understand so poorly, we have to turn to the philosophers.
-
-```{figure} ./figures/neanderthal.jpeg
-:alt: A Neanderthal flute of around 50 000 BCE
-:width: 400px
-:align: left
-:class: bg-primary
-
-A Neanderthal flute of around 50 000 BCE.
-```
 # Introductory remarks about consciousness
 
 If there is one thing we can be sure of, it is that we are conscious beings. René Descartes, whom many have labelled the father of modern philosophy, asked, what can one know for sure? His idea was to build in small, cautious steps on this absolute certainty, see for example @2019grayling. This is the origin of his *cogito, ergo sum*: 'I think, therefore I am'. He could equally well have said, 'I *feel*, therefore I am'. As Grayling states it,
