@@ -41,7 +41,7 @@ Consciousness is at once the most familiar thing in the world and the most myste
 These are the introductory words of David Chalmers in his classic work on consciousness. Not only is it the best known and most mysterious phenomenon we are aware of, but an awareness of consciousness also goes back a long, long time.
 
 One of the oldest known literary texts, the Epic of Gilgamesh, gives us a glimpse of the *experienced inner life* of the main protagonists, Gilgamesh and Enkidu. We live with them through adventures, friendship, love and lust and rejection, disappointment, empathy, bravery and cowardice. With Gilgamesh we are upset and defiant facing human mortality, and in the end, acceptance and resignation. These topics are thoroughly modern, yet go back to about 1200 BCE when a Mesopotamian scribe, scholar and priest, Sin-leqi-unninni, compiled the Epic of Gilgamesh into a coherent epic from even older cuneiform fragments[^2].
-[^2]: Beautifully explained by Andrew George [@2017george].
+[^2]:  Andrew George's [@2017george] explanation is well-worth listening to.
 
 ```{figure} ./figures/epic-xi.jpg
 :alt: The flood tablet
@@ -164,14 +164,30 @@ In the final instance, Gilgamesh was forced to accept his bodily mortality with 
 
 [^10]: The boatman of Utnapishtim, who ferries daily across the waters of death that divide the garden of the sun from the paradise where Utnapishtim lives for ever.
 
-Perhaps ironically, his true legacy was not in bricks and monuments, but in text.
+There is something intimately familiar for anyone who has suffered loss about Gilgamesh's agony over his mortality. His existential *angst* in the face of his own inevitable death. Yet, there is another aspect to his loss of Enkidu, as we learn from his words already quoted above, 
+```
+I weep for Enkidu, my friend,
+Bitterly moaning like a woman mourning
+I weep for my brother,
+You were the ax at my side,
+My hand's strength, the sword in my belt,
+The shield before me,
+A glorious robe, my fairest ornament;
+An evil fate has robbed me.
+```
+This is some mourning the loss of another *self*. 
+Here he 
+In the words of Grayling [@2026grayling],
+>  Consider the grief of Gilgamesh for Enkidu ..., and reflect on what it shows: an acute individuating awareness of self and 
+> other, the tie between them, the meaning of the tie's severance by the other's disappearance from the world. [Gilgamesh's] 
+> loss is profoundly felt as *intensely* personal and yet relational, cutting to the heart of himself and threatening to engulf 
+> him in the lonliness of his loss - the loss of engagement with another self.
+>
+>-- @2026grayling
 
+It is extraordinary that a text so ancient is yet so current.
 
-Self-awareness, a 'quality of experience', is present throughout the epic. It just might be part of the human condition. 
-
-:::{pull-quote}
-What is death but a loss of consciousness?
-:::
+I'll return to this theme as it points to the heart of questions facing us right now.
 
 
 # Introductory remarks about consciousness
@@ -191,18 +207,19 @@ The following are some of the ideas that come to mind:
 
 * All current entities that we think of as being conscious, or that we consider to have the potential of being conscious, are 
   biological. 
-  We do not imagine, for example, that a teaspoon is conscious. This, of course, does not guarantee that *only* biological systems can be conscious, and certainly leaves the question unanswered whether computational systems can become conscious or, perhaps, are conscious already, as Hinton believes. 
-* Consciousness is a personal, private experience. I listen intently to music a lot. Music that is 
-  generally but inaccurately described as *classical* music. Some of my friends also listen to music a lot, but my kind of music does not elicit in them the same type of experience as it does in me. Another example: I recently read Hemingway's *The Old Man and the Sea*. At some point I had to stop reading, despite the fact that it is no doubt a great literary work. The problem is that somehow I identify with that magnificent, brave animal that puts up such a heroic fight. Only to be destroyed in the end. I believe I would have cut the line and set it free. Why is my inner response so different from almost everyone else's? 
+  We do not imagine, for example, that a teaspoon is conscious. This, of course, does not guarantee that *only* biological entities can be conscious, only that entities we consider conscious thus far, have all been biological. This leaves the question wise open whether computational systems in particular can become conscious or, perhaps, are conscious already, as Hinton believes. 
+* Consciousness is a personal, private experience. Many find the music that moves me deeply, totally imcomprehensible.
+  The Mona Lisa, although admired, leaves me unmoved. Van Gogh's paintings move me in a profound way, even if they are 'just' paint on vanvass. This is weird - the reaction of others is diffferent.
 * Consciousness can be manipulated. It can be altered through drugs, or even turned off completely. Recovering from anaesthesia, 
   I was amazed (and pleased!) that I regained complete consciousness, no adverse effects. Was there any reason to expect that this should be the case? Apart from the fact that experience has taught us that anaesthesia is safe. Consciousness seems to be quite robust.
 * There is possibly another way in which one's consciousness changes, and that is through the impressions we constantly absorb. 
   The discussions one has, the books one reads, the experiences of both the mental and physical kind, all work together to form a personal consciousness, including biases.
-* Consciousness is selective. It is not something that exists complete as a single entity, a complete picture experienced as a whole.
-  Instead, it is selective: only the relevant bubbles up from some kind of background as needed. It is, perhaps, *instantiated* according to the needs of the situation. This is probably inevitable, a way to cope with our limited capacity and bandwidth. Not all facts carry the same weight, and determining and retaining that which is most relevant seems to be an essential skill[^12].
-* In a sense consciousness seems to be fleeting. I have often, at the end of a particularly rewarding visit, tried to imprint that 
-  reality into my consciousness. I would try to preserve that which I experienced in that moment, the feeling of the wind in my hair, the sounds, the visual impressions and above all that indefinable feeling of contentment, the urge to hang onto the moment, the introspection. Often, even the next day, back home, all of that is just a memory. Perhaps not just a memory, but an experience that can surface again and again. Yes, memory is part of consciousness and can have a strong qualitative component, as when one experiences something like nostalgia or regret.
-* The preceding points, except the last, can be described by our language skills. There is, however, an aspect 
+* Consciousness is selective. It is not something that exists complete as a single entity, a complete picture experienced 
+  as a whole.
+  Instead, it is selective: only the relevant bubbles up from some kind of background as needed. It is, perhaps, *instantiated* according to the needs of the situation. This is probably inevitable, a way to cope with our limited memory capacity and communication bandwidth. Being selective is necessary but also seems to be a skill to be consciously cultivated. Not all facts carry the same weight and among all the noise, determining and retaining that which is most relevant seems to be an essential[^12]. Perhaps now more than ever before.
+* In a sense consciousness, or maybe conscious reality, seems to be fleeting. I often try to impress the reality of my 
+  experience on my consciousness, to retain the reality of the moment. Only to lose it a short while later while, fortunately,  retaining the memory. Yes, memory is part of consciousness and can have a strong qualitative component, as when one experiences something like nostalgia or regret.
+* The preceding points except possibly the last, can be described by our language skills. There is, however, an aspect 
   of our consciousness where our vocabulary is inadequate. Is it possible to describe why an experience is *just so*? And not any other way. How does one articulate this, *just so*? It is not just my limited language skills that prevented me from explaining my inner feelings in the previous point.
 * We perceive the world from the vantage point of our own personal consciousness. There is no getting outside consciousness.
   For us, consciousness *is*, quite likely, *reality*. This implies that one has to be mindful of the way one's consciousness is formed.
@@ -270,13 +287,13 @@ Jaynes's timeline is also interesting. He postulates that verbal hallucinations 
 The immune system at work.
 ```
 
-Jaynes argues strongly that an entity can be intelligent but not conscious, with no inner, subjective experience. The immune system seems to be a fascinating example. It is wickedly clever, capable of recognising and eliminating invading harmful organisms. But only harmful organisms; benign organisms should be left strictly alone. When things go wrong, if the recognition part fails, debilitating auto-immune diseases can be the result. Particularly nifty is the role that *pattern recognition* plays in the identification of the foreign pathogens! See, for example, @2021li. 
+In order for his system to make sense, Jaynes (has to) argue that an entity can be intelligent without consciousness, without an inner, subjective experience. The immune system comes to mind. It is wickedly clever, capable of recognising and eliminating invading harmful organisms. But only harmful organisms; benign organisms should be left strictly alone. When things go wrong, if the recognition part fails, debilitating auto-immune diseases can be the result. Particularly nifty is the role that *pattern recognition* plays in the identification of the foreign pathogens! See, for example, @2021li. 
 
 The figure is from the Linus Pauling Institute at Oregon State University and shows [phagocytosis by an immune cell](https://lpi.oregonstate.edu/mic/health-disease/immunity)[^14].
 [^14]: The figure shows a macrophage, a specialised white blood cell that responds to invading pathogens by engulfing them (phagocytosis) and releasing pro-inflammatory cytokines. From the accompanying description:
     > Microorganisms like bacteria express pathogen-associated molecular patterns (PAMPs), which are recognized by pattern recognition receptors on the macrophage surface.
 
-The point is, all this activity takes place 'in the dark', without any conscious knowledge on our part, despite being highly intelligent and biologically based. As to why it has not developed consciousness, the short answer is perhaps: there has been no evolutionary pressure for the development of consciousness.
+The point is, all this activity, as far as we are concerned,  takes place 'in the dark', without any conscious experience on our part of all these highly intelligent, biologically based activities. One can ask whether there is perhaps a consciousness that is embedded in the immune system itself. That the little B- and T-cells actually have fun getting rid of the invading organims without us being aware of it. But then the question arises, what is the purpose of immune system consciousness? Can't it do its job without consciousness? This is a hard question.
 
 
 ## Thomas Nagel
@@ -444,38 +461,7 @@ Dennett's argument is rather neat: He explains the hard problem of Chalmers by d
 
 # Can AI develop consciousness?
 
-We arrive at long last at a point where we can begin to think about the possibility of conscious machines. Unsurprisingly, there are many views, some diametrically opposed. I have pointed out that Hinton does not doubt that AI is already conscious. Seth left a strong hint at the end of my discussion of his ideas that he does not agree. It is impossible to be comprehensive, so I'll restrict myself to a brief discussion of the views of Chalmers and Seth.
-
-## David Chalmers
-
-First arguing about evidence *in favour* of consciousness in large language models[^20], @2023chalmers asks about the possibility of a feature $X$ that serves as an indicator for consciousness in large language models:
-[^20]: Chalmers, writing in 2023 [@2023chalmers], confines his discussion to large language models, arguably a subfield of what we more recently came to think of as AI. 
-> that is, (i) large language models have $X$, and (ii) if a system has $X$, then it is conscious.
-
-He then investigates a few candidates for $X$, none of them convincingly indicative of consciousness.
-
-Arguing about evidence *against* consciousness, he casts the problem again in the form of a feature $X$ such that
-> (i) these models lack $X$, (ii) if a system lacks $X$, it probably isn't conscious, and give good reasons for (i) and (ii).
->
->-- @2023chalmers
-
-Chalmers gives six candidates for $X$, none of which seems totally convincing:
-
-1. $X$ = *Biology*
-2. $X$ = *Sense and Embodiment*
-3. $X$ = *World Models and Self Models*
-4. $X$ = *Recurrent Processing*
-5. $X$ = *Global Workspace*
-6. $X$ = *Unified Agency*
-
-Of these six, Chalmers calls the last one, *Unified Agency*, perhaps the deepest. Large language models can take on many different personas. 'They often seem to lack stable goals and beliefs of their own over and above the goal of predicting text'. For those who argue that consciousness requires a 'certain unity', the disunity of LLMs 'may call their consciousness into question'.
-
-:::{pull-quote}
-Of course there's a lot we don't understand here. One major gap in our understanding is that we
-don't understand consciousness. That's a hard problem, as they say.
-:::
-> 
->-- @2023chalmers
+We arrive at long last at a point where we can begin to think about the possibility of conscious machines. Unsurprisingly, there are many views, even diametrically opposed views. I have pointed out that Hinton is adament, AI is already conscious. Seth requires a biological system for consciousness.  
 
 ## Anil Seth
 
@@ -537,11 +523,11 @@ The brain is not a Turing machine made of meat.
 >
 >-- @2026seth
 
-This conclusion gives me comfort - the consequences of AI with consciousness are dire.
+Where does all of this leave us?
 
-# Consequences of AI with consciousness
+# Back to the future
 
-The way we think about conscious AI matters for the systems themselves. As Seth, and many others, stated, 
+The way we think about conscious AI matters for the systems themselves. As Seth, and many others, pointed out, 
 :::{pull-quote}
 with consciousness comes moral status, the potential for suffering and, perhaps, rights.
 :::
