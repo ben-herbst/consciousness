@@ -569,7 +569,7 @@ Grayling [@2026grayling] finds two reasons for optimism:
 
 Going forward, we need to reassess what makes life worth living. What is it from our present condition that we want to take forward? Said differently, what do we stand to lose if we leave everything behind? 
 
-Before I briefly point out what we stand to lose, let's have a look at how Anthropic sees the future as spelled out in their recent IPO [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm). Their headline reads,
+Before I briefly point out what we stand to lose, let's have a look at how Anthropic sees the future as spelled out in their recent IPO [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). Their headline reads,
 
 :::{pull-quote}
 We believe that AI is one of the most consequential technologies in human history. If managed well, it could rapidly accelerate scientific innovation, greatly increase economic growth rates, bring cures for major diseases within reach, and solve problems that have resisted generations of effort.
