@@ -572,7 +572,7 @@ Going forward, we need to reassess what makes life worth living. What is it from
 Before I briefly point out what we stand to lose, let's have a look at how Anthropic sees the future as spelled out in their recent IPO [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). Their headline reads,
 
 :::{pull-quote}
-We believe that AI is one of the most consequential technologies in human history. If managed well, it could rapidly accelerate scientific innovation, greatly increase economic growth rates, bring cures for major diseases within reach, and solve problems that have resisted generations of effort.
+We believe that AI is one of the most consequential technologies in human history. If managed well, it could rapidly accelerate scientific innovation, greatly increase economic growth rates, bring cures for major diseases within reach, and solve problems that have resisted generations of human effort.
 :::
 
 Who doesn't want us to find a cure for cancer, Alzheimer's or any other devastatingly cruel disease? Who doesn't want to become rich through accelerated economic growth, or solve the great problems of humanity? Spelling it out, Anthropic anticipates a *Transformation of Intelligence*:
