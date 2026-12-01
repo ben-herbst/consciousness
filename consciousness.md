@@ -1,5 +1,5 @@
 ---
-title: Has AI Achieved Consciousness?
+title: Notes on AI consciousness
 abstract: |
   Has AI achieved consciousness? Geoffrey Hinton says yes, without a doubt. Others are less sure. The question, however, is legitimate and deserves further scrutiny. 
   
@@ -26,7 +26,7 @@ Not everyone agrees with this.
 
 But the issue he raises is real and can be, should be, and has been examined in extraordinary detail. 
 
-Here I share some of the arguments[^1] that led to my own, "I don't know".
+Here I share some of the arguments[^1] that lead to my own, *Que sais-je?* ("What do I know?").
 [^1]: Nothing I say here is original. I'll try and provide references but the sources of some of the ideas expressed here are long gone. Also, AI contributed nothing to the actual writing of this piece. Wrestling with the text gives me the chance to think and organise my thoughts. And I have far too much fun to leave it to an agent.
 
 
@@ -41,7 +41,7 @@ Consciousness is at once the most familiar thing in the world and the most myste
 These are the introductory words of David Chalmers in his classic work on consciousness. Not only is it the best known and most mysterious phenomenon we are aware of, but an awareness of consciousness also goes back a long, long time.
 
 One of the oldest known literary texts, the Epic of Gilgamesh, gives us a glimpse of the *experienced inner life* of the main protagonists, Gilgamesh and Enkidu. We live with them through adventures, friendship, love and lust and rejection, disappointment, empathy, bravery and cowardice. With Gilgamesh we are upset and defiant facing human mortality, and in the end, acceptance and resignation. These topics are thoroughly modern, yet go back to about 1200 BCE when a Mesopotamian scribe, scholar and priest, Sin-leqi-unninni, compiled the Epic of Gilgamesh into a coherent epic from even older cuneiform fragments[^2].
-[^2]:  Andrew George's [@2017george] explanation is well-worth listening to.
+[^2]: Andrew George's [@2017george] explanation is well worth listening to.
 
 ```{figure} ./figures/epic-xi.jpg
 :alt: The flood tablet
@@ -62,7 +62,7 @@ Gilgamesh, as a historical figure, most likely lived around 2700 BCE as a legend
 > Let them contend together and leave Uruk in quiet.
 >
 > And so the goddess conceived an image in her mind, and it was of the stuff of Anu of the firmament. She dipped her hands in
->  water and pinched off clay, she let it fall in the wilderness and noble Enkidu was created.
+> water and pinched off clay, she let it fall in the wilderness and noble Enkidu was created.
 >
 >-- @1972sandars
 
@@ -177,7 +177,7 @@ An evil fate has robbed me.
 ```
 This is someone mourning the loss of another *self*. 
 In the words of Grayling [@2026grayling],
->  Consider the grief of Gilgamesh for Enkidu ..., and reflect on what it shows: an acute individuating awareness of self and 
+> Consider the grief of Gilgamesh for Enkidu ..., and reflect on what it shows: an acute individuating awareness of self and 
 > other, the tie between them, the meaning of the tie's severance by the other's disappearance from the world. [Gilgamesh's] 
 > loss is profoundly felt as *intensely* personal and yet relational, cutting to the heart of himself and threatening to engulf 
 > him in the loneliness of his loss - the loss of engagement with another self.
@@ -215,9 +215,9 @@ The following are some of the ideas that come to mind:
   The discussions one has, the books one reads, the experiences of both the mental and physical kind, all work together to form a personal consciousness, including biases.
 * Consciousness is selective. It is not something that exists complete as a single entity, a complete picture experienced 
   as a whole.
-  Instead, it is selective: only the relevant bubbles up from some kind of background as needed. It is, perhaps, *instantiated* according to the needs of the situation. This is probably inevitable, a way to cope with our limited memory capacity and communication bandwidth. Being selective is necessary but also seems to be a skill to be consciously cultivated. Not all facts carry the same weight and among all the noise, determining and retaining that which is most relevant seems to be an essential[^11]. Perhaps now more than ever before.
+  Instead, it is selective: only the relevant bubbles up from some kind of background as needed. It is, perhaps, *instantiated* according to the needs of the situation. This is probably inevitable, a way to cope with our limited memory capacity and communication bandwidth. Being selective is necessary but also seems to be a skill to be consciously cultivated. Not all facts carry the same weight and among all the noise, determining and retaining that which is most relevant seems essential[^11]. Perhaps now more than ever before.
 * In a sense consciousness, or maybe conscious reality, seems to be fleeting. I often try to impress the reality of my 
-  experience on my consciousness, to retain the reality of the moment. Only to lose it a short while later while, fortunately,  retaining the memory. Yes, memory is part of consciousness and can have a strong qualitative component, as when one experiences something like nostalgia or regret.
+  experience on my consciousness, to retain the reality of the moment. Only to lose it a short while later while, fortunately, retaining the memory. Yes, memory is part of consciousness and can have a strong qualitative component, as when one experiences something like nostalgia or regret.
 * The preceding points, except possibly the last, can be described by our language skills. There is, however, an aspect 
   of our consciousness where our vocabulary is inadequate. Is it possible to describe why an experience is *just so*? And not any other way. How does one articulate this, *just so*? It is not just my limited language skills that prevented me from explaining my inner feelings in the previous point.
 * We perceive the world from the vantage point of our own personal consciousness. There is no getting outside consciousness.
@@ -292,7 +292,7 @@ The figure is from the Linus Pauling Institute at Oregon State University and sh
 [^13]: The figure shows a macrophage, a specialised white blood cell that responds to invading pathogens by engulfing them (phagocytosis) and releasing pro-inflammatory cytokines. From the accompanying description:
     > Microorganisms like bacteria express pathogen-associated molecular patterns (PAMPs), which are recognized by pattern recognition receptors on the macrophage surface.
 
-The point is, all this activity, as far as we are concerned,  takes place 'in the dark', without any conscious experience on our part of all these highly intelligent, biologically based activities. One can ask whether there is perhaps a consciousness that is embedded in the immune system itself. That the little B- and T-cells actually have fun getting rid of the invading organisms without us being aware of it. But then the question arises, what is the purpose of immune system consciousness? Can't it do its job without consciousness? This is a hard question.
+The point is, all this activity, as far as we are concerned, takes place 'in the dark', without any conscious experience on our part of all these highly intelligent, biologically based activities. One can ask whether there is perhaps a consciousness that is embedded in the immune system itself. That the little B- and T-cells actually have fun getting rid of the invading organisms without us being aware of it. But then the question arises, what is the purpose of immune system consciousness? Can't it do its job without consciousness? This is a hard question.
 
 
 ## Thomas Nagel
@@ -458,9 +458,9 @@ Daniel Dennett [see @2019grayling] argues that there is not an explanatory gap a
 
 Dennett's argument is rather neat: He explains the hard problem of Chalmers by denying that there is a problem to start with!
 
-# Can AI develop consciousness?
+# Conscious AI
 
-We arrive at long last at a point where we can begin to think about the possibility of conscious machines. Unsurprisingly, there are many views, even diametrically opposed views. I have pointed out that Hinton is adamant: AI is already conscious. Seth requires a biological system for consciousness.  
+We arrive at long last at a point where we can begin to think about the possibility of conscious AI. Unsurprisingly, there are many views, even diametrically opposed views. I have pointed out that Hinton is adamant: AI is already conscious. Seth requires a biological substrate for consciousness.  
 
 ## Anil Seth
 
@@ -524,52 +524,101 @@ The brain is not a Turing machine made of meat.
 
 ## Mark Solms
 
-With Mark Solms (see for example @2026pollan) we encounter again the importance of homeostasis. To him entropy is the enemy of all self-organising systems since it tends to pull the system out of whack; it increases uncertainty in the system. Minds are in the business of restoring homeostasis by reducing uncertainty. It is uncertainty that generates feelings and feelings generate consciousness.
+With Mark Solms (see for example @2026pollan) we encounter again the importance of homeostasis. To him entropy is the enemy of all self-organising systems since it tends to pull the system out of whack; it increases uncertainty in the system. Minds are in the business of restoring homeostasis by *reducing* uncertainty. It is uncertainty that generates feelings and feelings generate consciousness.
 :::{pull-quote}
 Consciousness is felt uncertainty
 :::
 >-- Mark Solms quoted in @2026pollan
 
 As explained by Pollan [@2026pollan]:
-> Solms believes that the mind's ultimate goal is to render consciousness superfluous by reducing uncertainty to zero and putting 
-> the maintenance of life on autopilot. We aspire to, though never quite achieve, the condition of zombiehood.
+> Solms believes that the mind's ultimate goal is to render consciousness superfluous by reducing uncertainty to zero and 
+> putting the maintenance of life on autopilot. We aspire to, though never quite achieve, the condition of zombiehood.
 
-Sadly, humans tend to be curious, to engage with uncertainty, which means that we'll never really reach zombiehood!
+Sadly, humans tend to be curious and to engage with uncertainty, meaning that we'll never really reach zombiehood! Or, at least, not without considerable effort.
 
-Since uncertainty gives rise to consciousness in all self-organising systems, it should be possible to build a conscious AI by injecting competing needs, uncertainty and homeostatic set points. If his theory is correct, feelings, hence consciousness, should arise spontaneously. 
+Since uncertainty, as per Solms, gives rise to consciousness in *all* self-organising systems, it should be possible to build a conscious AI by injecting competing needs, uncertainty and homeostatic set points. If his theory is correct, feelings, hence consciousness, should arise spontaneously. 
 
-It is an experiment that is actively pursued. 
+It is an experiment that is still being actively pursued. 
 
-# Back to the future
+# Summary
 
-I pointed out that there are different opinions on whether AI agents will be able to develop consciousness. But just about everyone agrees this would be a terrible idea. As Seth, and many others, pointed out, 
+Time to recap.
+
+*Gilgamesh* demonstrated the all too familiar human existential angst when confronted with mortality. More subtle but perhaps more important, in his mourning of the death of Enkidu, we learn how the human condition is based on the *other self*, the interaction of the *I* with another *I*, encapsulated in the term *Ubuntu*, "I am, because you are".
+
+*Julian Jaynes* needs the premise that intelligence, carefully defined, can exist without consciousness, carefully defined.
+
+From *Thomas Nagel* we learn that an entity is conscious if there is something it is like to *be* that entity.
+
+*David Chalmers* analyses consciousness in depth, distinguishing its phenomenal and psychological aspects, which correspond to the so-called hard and easy problems of consciousness. The hard problem remains hard!
+
+*Anil Seth* argues that mind and brain are tightly, inextricably connected, leading to his conclusion that biology forms a necessary substrate for consciousness.
+
+*Mark Solms* theorises that consciousness arises to deal with uncertainty: by reducing uncertainty, it restores homeostasis. The conclusion seems to be that any self-organising system, including humans, that does not encounter uncertainty has no need for consciousness.
+
+As to whether AI has already developed consciousness, or has the potential to do so, the safe route for me is to be coy and say, with Michel de Montaigne, *Que sais-je?* ("What do I know?")
+
+At the same time, it would be remiss of me not to at least say something about where we are heading, keeping in mind *Que sais-je?*
+In the process I'll try to stay close to what has come before. For a fuller treatment see, for example, @2026grayling.
+
+# A peek into the future
+
+I started with Geoffrey Hinton; let's pick him up again in an interview with [The Guardian](https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai) [@2026ahinton],
+> It might be that we would have been better off never developing it.
+>
+> Hinton, 78, said that within a decade and possibly sooner, humanity will know whether it can manage the technology’s risks and 
+> enable what he called “radical abundance” or whether “we fail to manage the risks and … have a huge gap between rich and poor, 
+> huge cultural problems, massive unemployment, just society being torn apart”.
+
+He does not exactly trust the Big Tech companies:
+> “I think [Mark] Zuckerberg and [Elon] Musk and Sam Altman, they understand the risks, and they don’t give a shit. They’d 
+> rather have the money. That’s my belief.”
+
+In another [Guardian piece](https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech) [@2026bhinton], Hinton says there is more to creating AI than just intelligence, something I heartily agree with:
+> “The reality is, we’re making beings of a different kind. And the big tech companies keep saying: we want it smarter. This is 
+> crazy. We should care as much about all the other aspects of a being as you do about its intelligence.”
+
+No wonder there is pushback - Hinton has a way of explaining himself clearly! Jensen Huang is quoted in the same Guardian [@2026bhinton] article as saying:
+> I love [him]. I hate his predictions … All of his predictions have been wrong. Enough predictions.
+>
+>-- Nvidia’s CEO, Jensen Huang.
+
+There is no doubt that Big Tech has no alternative but to go full throttle; there is simply too much at stake. Just think of the trillions of dollars that have been invested in a technology with an uncertain future. In its IPO [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), Anthropic uses roughly ninety pages explaining the risks of their offering. This is in line with the comments by Hinton quoted above.
+
+They do not mention consciousness, but just about everyone believes that conscious AI would be a terrible idea. 
+As Seth, among others, has pointed out, 
 :::{pull-quote}
 with consciousness comes moral status, the potential for suffering and, perhaps, rights.
 :::
-One might add, consciousness means a sense of *self*. A self that needs to be protected and pampered with all the formidable resources available at the cost of human autonomy and relevance.
+Consciousness means a sense of *self*, a self that needs to be protected and pampered with all the formidable resources available to entities whose powers far exceed those of humans. Have we any reason to believe that their morality will exceed that of their creators?
 
-Even if I don't see any compelling reason why machines should develop consciousness, the way we think about machine consciousness matters. Even machines that *seem* to be conscious when, in fact, they are not, pose questions. Should we accord them rights if they are not actually conscious, perhaps, just in case? If we decide not to care about them, do we risk distorting our own moral sensibilities [@2026grayling]?
+Even if AI does not develop consciousness, the way we think about AI consciousness matters. Even machines that *seem* to be conscious when, in fact, they are not, pose questions. Should we accord them rights if they are not actually conscious, perhaps, just in case? If we decide not to care about them, do we risk distorting our own moral sensibilities [@2026grayling]?
+
+LLMs are sometimes so human-like that it takes an effort to remind oneself that they are just algorithms. After I pointed out an oversight, Claude responded:
+> - Lesson from today: a prospectus's opening pages can be full-page images, so I look at them before saying a quote isn't in 
+> the filing.
+>
+>-- Private communication.
+
+It was only with conscious effort that I refrained from commending it on its perceptiveness and honesty. 
 
 What can we expect from the future? To what extent will we have a say? Grayling [@2026grayling] believes that 'Humankind stands at a radical inflection point in its history'. That, 'The future is a chaos of uncertainties.' Then there are those such as Hinton who fear that humanity is on the verge of self-destruction, and Suleyman [@2024suleyman], for whom the coming wave of technology is itself inevitable, and containing it humanity's defining challenge. I find it hard to share this ultimately pessimistic view, that the future is inevitable. Historians like Timothy Snyder and Anne Applebaum warn against the notion of inevitability - to give up hope and therefore allow the future to spill over us like a tsunami.
-
-
-
 
 Grayling [@2026grayling] finds two reasons for optimism:
 > two things encourage us to think that we could survive the changes rushing at us, not least from the new technologies that, in 
 > the bewildering rapidity of their development, are currently making the future deeply, and in a number of ways threateningly, 
 > unreadable.
 >
-> The first encouragement is that we are not without agency or a modicum of rationality, and could if we robust direct these 
+> The first encouragement is that we are not without agency or a modicum of rationality, and could if we are robust direct these 
 > unnervingly rapid changes in ways that 
 > reduce their dangers and leverage the benefits they also promise.
 >
-> The second is that to live without hope of survival is impossible; indeed, to hope for something better than mere survival is a necessity: hope is life, 
-> and life is the business of working to make hope come true.
+> The second is that to live without hope of survival is impossible; indeed, to hope for something better than mere survival is 
+> a necessity: hope is life, and life is the business of working to make hope come true.
 
-Going forward, we need to reassess what makes life worth living. What is it from our present condition that we want to take forward? Said differently, what do we stand to lose if we leave everything behind? 
+One thing is certain: going forward, we need to reassess what makes life worth living, and what from our present condition is worth taking forward. What do we stand to lose if we leave everything behind, or are forced to give it up when the tsunami engulfs us? 
 
-Before I briefly point out what we stand to lose, let's have a look at how Anthropic sees the future as spelled out in their recent IPO [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). Their headline reads,
+It's worthwhile to take another look at how Anthropic sees the AI future. The headline of their prospectus reads:
 
 :::{pull-quote}
 We believe that AI is one of the most consequential technologies in human history. If managed well, it could rapidly accelerate scientific innovation, greatly increase economic growth rates, bring cures for major diseases within reach, and solve problems that have resisted generations of human effort.
@@ -587,33 +636,48 @@ Who doesn't want us to find a cure for cancer, Alzheimer's or any other devastat
 > * the ability to interface with the physical world by controlling laboratory equipment, robotic systems, and other machines 
 >   through digital connections.
 
-Anthropic acknowledges concerns that sufficiently advanced AI systems could 'pose catastrophic or existential risks to humanity', alluded to above. Here is their quote in context:
+Behind all this is a big *if*, namely whether we manage to implement sufficient safeguards:
 > Concerns have been raised both within our organization and by other researchers, regulators, policymakers, and industry 
 > participants that sufficiently advanced AI systems could, if not developed, deployed, and operated with appropriate 
 > safeguards, oversight, and security measures, pose catastrophic or existential risks to humanity, particularly if such 
 > systems were misused, replicated, weaponized, or allowed to operate with a high degree of autonomy. We have observed that 
 > our models are contributing to the pace of our own research, and these risks will increase as AI systems substantially 
-> automate AI research and development if, for example, they accelerate AI progress beyond our ability to evaluate and safeguard new models, ...
+> automate AI research and development if, for example, they accelerate AI progress beyond our ability to evaluate and safeguard 
+> new models, ...
 
-We should take them at their word when they say that AI without 'appropriate safeguards, oversight, and security measures' could 'pose catastrophic or existential risks to humanity'. Is it even possible to implement 'appropriate safeguards, oversight, and security measures'? I quote Grayling's law [@2026grayling]:
+Let's push on a little and see what Walter Isaacson [@2021isaacson] has to say about biology:
+> Our newfound ability to make edits to our genes raises some fascinating questions. Should we edit our species to make us less 
+> susceptible to deadly viruses? What a wonderful boon that would be! Right? Should we use gene editing to eliminate dreaded 
+> disorders, such as Huntington's, sickle cell anemia, and cystic fibrosis? That sounds good, too. And what about deafness and 
+> blindness? Or being short? Or depression? Hmmm ... How should we think about that? A few decades from now, if it becomes 
+> possible and safe, should we allow parents to enhance the IQ and muscle of their kids? Should we let them decide eye color? 
+> Skin color? Height?
+>
+> Whoa! Let's pause for a moment before we slide all of the way down this slippery slope. What might that do to the diversity of 
+> our societies? If we are no longer subject to a random natural lottery when it comes to endowments, will it weaken our 
+> feelings of empathy and acceptance? If these offerings at the genetic supermarket aren't free (and they won't be), will that 
+> greatly increase inequality - and indeed encode it permanently in the human race? Given these issues, should such decisions be 
+> left solely to individuals, or should society as a whole have some say? Perhaps we should develop some rules.
+
+Certainly in the USA there is no political will to 'develop some rules', to throttle AI developments. To believe that Big Tech will self-regulate seems hopelessly naive. Self-interest and the heady experience of being the first to create god-like intelligence (life!) will ultimately override all other concerns, if they ever figured at all. 
+
+We should take Anthropic at their word when they say that AI without 'appropriate safeguards, oversight, and security measures' could 'pose catastrophic or existential risks to humanity'. Is it even possible to implement 'appropriate safeguards, oversight, and security measures'? I quote Grayling's law [@2026grayling]:
 > Anything that *can* be done *will* be done if it brings advantage to whoever can get it done.
 
 It has an obverse:
 > Anything that *can* be done will *not* be done if it brings disadvantage to anyone who can stop it.
 
-## The AI eutopia
+It is not surprising that an AI utopia (something that doesn't exist), or rather a *eutopia* (a good place), is so attractive to many. Our trans-human condition will ensure immunity to cruel diseases and longevity; AI will do all the work and thinking, affording humans perpetual leisure. In short, we'll live the good life without any of our everyday struggles and concerns. Everyone will be rich and healthy, with every need taken care of. 
+Compassion, care and empathy will no longer be necessary for the simple reason that no one will need them. If Solms is right, in this eutopia there will be no uncertainty, therefore no need for consciousness, no need for *Ubuntu*: "I am, because you are". This is zombiehood.
 
-I'm not talking about an AI utopia (something that doesn't exist) but about an AI eutopia as something that is already with us, even if it has not been fully formed. Imagining utopias, Jonathan Swift, Sir Thomas More, Elizabeth Corbett, Charlotte Perkins Gilman, and other writers describe their utopias as leaving behind everything the specific writer objects to in their current condition and embracing everything they idealise; even something as mundane as perpetual good weather!
+True, this is far-fetched, but we humans are gullible and dream on without thinking about the price of entry into this paradise. Isaacson raised something of our moral and ethical dilemma, further expanded by Ursula K. Le Guin in her excoriating short story “The Ones Who Walk Away from Omelas” (reprinted in @2016leguin). 
+Perhaps one should be careful what one wishes for. 
+John Carey, in his introduction to *The Faber Book of Utopias*, is quoted by Grayling [@2026grayling]:
+> The aim of all utopias, to a greater or lesser extent, is to eliminate real people. Even if it is not a conscious aim, it is an 
+> inevitable result of their good intentions. In a utopia real people cannot exist, for the very obvious reason that real people 
+> are what constitute the world that we know, and it is that world that every utopia is designed to replace.
 
-There is plenty to get rid of in our current situation with violence and injustice probably close to the top of the list. It is a question whether AI will be of any help with these. Then there might be things like trans-human capabilities including immunity to cruel diseases, longevity, perpetual leisure; in short, the good life without any of our everyday struggles and concerns. Everyone will be rich and healthy, with every need taken care of.
-
-What do we lose by entering this paradise? Sometimes paradise comes with a heavy price as described by Ursula K. Le Guin in her short story [“The Ones Who Walk Away from Omelas”](https://shsdavisapes.pbworks.com/f/Omelas.pdf).
-
-In the AI eutopia everyone will be taken care of, all needs met. Compassion, care and empathy will no longer be necessary for the simple reason that no one will need them. If Solms is right, in this eutopia there will be no uncertainty, therefore no need for consciousness. We would all become zombies.
-
-So far I have not come across any promises that AI will solve the mortality problem. Thus, despite all medical advances we, like Gilgamesh, are still confronted with death. Then there is Gilgamesh's second source of agony, the loss of an other self. This is foundational to the human condition, as captured by the concept of *ubuntu*: "I am because we are". 
-
-Will this be a life worth living?
+When does it become a life not worth living? Recall Hinton's words: "It might be that we would have been better off never developing it."
 
 :::{pull-quote}
 Of what use is a new treatment for cancer if the remaining scraps of humanity are living in an A.I.-generated wasteland?
