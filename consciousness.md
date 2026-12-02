@@ -1,18 +1,19 @@
 ---
 title: Notes on AI consciousness
 abstract: |
-  Has AI achieved consciousness? Geoffrey Hinton says yes, without a doubt. Others are less sure. The question, however, is legitimate and deserves further scrutiny. 
+  Has AI achieved consciousness? Geoffrey Hinton replies with an adamant "absolutely". Others are less sure. The question, however, is legitimate and deserves further scrutiny. 
   
   I'll try to motivate why it is hard to come up with a definitive answer. 
 ---
 
 # Preamble
 
-The reader is forgiven if he/she expects a definite answer, "yes" or "no", to this question. In that case, expect to be disappointed with my momentous conclusion, 'I don't know'.
+The reader is forgiven if he/she expects a definite answer, "yes" or "no", to this question. In that case, expect to be disappointed with "What do I know?"
 
 [Geoffrey Hinton](https://futurism.com/artificial-intelligence/nobel-scientist-geoffrey-hinton-ai-conscious-toast) was quoted as saying,
 
-> AI has just as much subjective experience as we do. A recent paper showed AI changes its behavior when it thinks that it's being tested, it's aware it is being tested.
+> AI has just as much subjective experience as we do. A recent paper showed AI changes its behavior when it thinks that it's 
+> being tested, it's aware it is being tested.
 >
 > Now, normally, when you say something's aware of that, that means it's conscious. Being conscious and being aware are pretty much the same thing.
 >
@@ -27,10 +28,10 @@ Not everyone agrees with this.
 But the issue he raises is real and can be, should be, and has been examined in extraordinary detail. 
 
 Here I share some of the arguments[^1] that lead to my own, *Que sais-je?* ("What do I know?").
-[^1]: Nothing I say here is original. I'll try and provide references but the sources of some of the ideas expressed here are long gone. Also, AI contributed nothing to the actual writing of this piece. Wrestling with the text gives me the chance to think and organise my thoughts. And I have far too much fun to leave it to an agent.
+[^1]: Nothing I say here is original. I'll try and provide references but the sources of some of the ideas expressed here are long gone. Also, in the age of AI writing, I'm even more aware than in the past of how wrestling with the text clarifies my own thinking. Anyway, despite the wrestling, I have far too much fun to leave it to an AI agent.
 
 
-# Back to the past
+# Back into the past
 
 :::{pull-quote}
 Consciousness is at once the most familiar thing in the world and the most mysterious. There is nothing we know about more directly than consciousness, but it is far from clear how to reconcile it with everything else we know.
@@ -40,8 +41,7 @@ Consciousness is at once the most familiar thing in the world and the most myste
 
 These are the introductory words of David Chalmers in his classic work on consciousness. Not only is it the best known and most mysterious phenomenon we are aware of, but an awareness of consciousness also goes back a long, long time.
 
-One of the oldest known literary texts, the Epic of Gilgamesh, gives us a glimpse of the *experienced inner life* of the main protagonists, Gilgamesh and Enkidu. We live with them through adventures, friendship, love and lust and rejection, disappointment, empathy, bravery and cowardice. With Gilgamesh we are upset and defiant facing human mortality, and in the end, acceptance and resignation. These topics are thoroughly modern, yet go back to about 1200 BCE when a Mesopotamian scribe, scholar and priest, Sin-leqi-unninni, compiled the Epic of Gilgamesh into a coherent epic from even older cuneiform fragments[^2].
-[^2]: Andrew George's [@2017george] explanation is well worth listening to.
+One of the oldest known literary texts, the Epic of Gilgamesh, gives us a glimpse of the *experienced inner life* of the main protagonists, Gilgamesh and Enkidu. We live with them through adventures, friendship, love and lust and rejection, disappointment, empathy, bravery and cowardice. With Gilgamesh we are upset and defiant facing human mortality, and in the end, acceptance and resignation. These topics are thoroughly modern, yet go back to about 1200 BCE when a Mesopotamian scribe, scholar and priest, Sin-leqi-unninni, compiled the Epic of Gilgamesh into a coherent epic from even older cuneiform fragments. Andrew George's account [@2017george] is well worth listening to.
 
 ```{figure} ./figures/epic-xi.jpg
 :alt: The flood tablet
@@ -52,29 +52,29 @@ One of the oldest known literary texts, the Epic of Gilgamesh, gives us a glimps
 The flood tablet from the Epic of Gilgamesh.
 ```
 
-Gilgamesh, as a historical figure, most likely lived around 2700 BCE as a legendary ruler of the city-state of Uruk[^3], two-thirds god, one-third human. The culmination of the epic poem is described on the eleventh tablet where, in search of immortality, Gilgamesh meets Utnapishtim[^4], the sole survivor of the flood and the only human ever granted immortality by the gods. Long before that, we meet Gilgamesh as the brutal ruler and tyrant of Uruk. When the citizens of Uruk lamented to the gods, they cried out,
+Gilgamesh, as a historical figure, most likely lived around 2700 BCE as a legendary ruler of the city-state of Uruk[^2], two-thirds god, one-third human. The culmination of the epic poem is described on the eleventh tablet where, in search of immortality, Gilgamesh meets Utnapishtim[^3], the sole survivor of the flood and the only human ever granted immortality by the gods. When we first meet Gilgamesh, he is the brutal ruler and tyrant of Uruk. When the citizens of Uruk lamented to the gods, they cried out,
 > 'A goddess made him, strong as a savage bull, none can withstand his arms.
 > No son is left with his father, for Gilgamesh takes them all; and is this the king, the shepherd of his people?
 > His lust leaves no virgin to her lover, neither the warrior's daughter nor the wife of the noble'.
-> When Anu[^5] had heard their lamentation the gods cried to Aruru[^6], the goddess of creation,
+> When Anu[^4] had heard their lamentation the gods cried to Aruru[^5], the goddess of creation,
 > 'You made him O Aruru, now create his equal;
 > let it be as like him as his own reflection, his second self, stormy heart for stormy heart. 
-> Let them contend together and leave Uruk in quiet.
+> Let them contend together and leave Uruk in quiet.'
 >
 > And so the goddess conceived an image in her mind, and it was of the stuff of Anu of the firmament. She dipped her hands in
 > water and pinched off clay, she let it fall in the wilderness and noble Enkidu was created.
 >
 >-- @1972sandars
 
-[^3]: The biblical Erech in southern Babylonia. Shown by excavations to have been an important city from very early times, with great temples to Anu and Ishtar. After the flood, the seat of a dynasty of kings, among whom Gilgamesh was the fifth and the most famous.
-[^4]: Utnapishtim is the Mesopotamian counterpart of Noah in the biblical flood story. He, the sole survivor of the flood thousands of years ago, was the only human being granted immortality by the gods. This was out of desperation over what to do with him after the flood, a once-off and not a way out for Gilgamesh, see Andrew George [@2017george].
-[^5]: The king of the gods, and god of the firmament.
-[^6]: Mother goddess, who in the epic creates Enkidu from clay.
+[^2]: The biblical Erech in southern Babylonia. Shown by excavations to have been an important city from very early times, with great temples to Anu and Ishtar. After the flood, the seat of a dynasty of kings, among whom Gilgamesh was the fifth and the most famous.
+[^3]: Utnapishtim is the Mesopotamian counterpart of Noah in the biblical flood story.
+[^4]: The king of the gods, and god of the firmament.
+[^5]: Mother goddess, who in the epic creates Enkidu from clay.
 
-Enkidu lived with the wild animals and ate grass with them, pure and unspoiled. 'He was innocent of mankind'. When Gilgamesh learned of Enkidu, he sent a harlot: 
+Enkidu, covered with hair, lived with the wild animals and ate grass, pure and unspoiled. 'He was innocent of mankind'. When Gilgamesh learned of Enkidu, he sent a harlot: 
 > At the drinking hole she will strip and when he sees her beckoning he will embrace her and the wilderness will surely reject him.
 
-So it turned out to be, and afterwards he tried to go back to the wild beasts,
+So it turned out to be: his previous life was closed off to him.
 > Then, when the gazelle saw him, they bolted away; and when the wild creatures saw him they fled. 
 > Enkidu would have followed, but his body was bound as though with a cord, his knees gave way when he started to run, 
 > his swiftness was gone. And now the wild creatures had all fled away; Enkidu was grown weak, for wisdom was in him and 
@@ -91,21 +91,20 @@ When Gilgamesh tried to enter the house, Enkidu blocked his way.
 > Mighty Gilgamesh came on and Enkidu met him at the gate. He put out his foot and prevented Gilgamesh from entering the house,
 > so they grappled, holding each other like bulls locked together. They broke the doorposts and the walls shook. Gilgamesh bent
 > his knee with his foot planted on the ground and with a turn Enkidu was thrown. Then immediately his fury died. When 
-> Enkidu was thrown, he said to Gilgamesh, 'There is no other like you in the world. Ninsun[^7], who is as strong as an ox in the 
+> Enkidu was thrown, he said to Gilgamesh, 'There is no other like you in the world. Ninsun[^6], who is as strong as an ox in the 
 > byre, she was the mother who bore you and now you are raised above all men, and Enlil has given you the kingship, 
 > for your strength surpasses the strength of men'.
 >
 >-- @1972sandars
 
-[^7]: The mother of Gilgamesh and noted for wisdom.
+[^6]: The mother of Gilgamesh and noted for wisdom.
 
-Gilgamesh and Enkidu became inseparable, fighting and defeating the mighty Humbaba, a ferocious giant.
+Gilgamesh and Enkidu became inseparable companions, fighting and defeating the mighty Humbaba, a ferocious giant guarding the Cedar Forest.
 > When he roars it is like the torrent of the storm.
 > His breath is like fire,
 > and his jaws are death itself.
 
-
-As Gilgamesh cleanses himself after the battle, glorious Ishtar[^8]
+As Gilgamesh cleanses himself after the battle, glorious Ishtar[^7]
 > lifted her eyes, seeing the beauty of Gilgamesh. She said, 'Come to me Gilgamesh, and be my bridegroom; grant me seed of 
 > your body, let me be your bride and you will be my husband'.
 > 
@@ -119,9 +118,9 @@ As Gilgamesh cleanses himself after the battle, glorious Ishtar[^8]
 >
 >-- @1972sandars
 
-[^8]: The Sumerian Inanna, the goddess of love and fertility, also the goddess of war.
+[^7]: The Sumerian Inanna, the goddess of love and fertility, also the goddess of war.
 
-So Anu gave her the Bull of Heaven[^9] to destroy Gilgamesh. Instead, Gilgamesh and Enkidu killed the Bull of Heaven. Ishtar, scorned, flew into a rage and cursed Gilgamesh, and the gods decreed that Enkidu must die. After suffering greatly, he died. And Gilgamesh wept over Enkidu:
+So Anu gave her the Bull of Heaven[^8] to destroy Gilgamesh. Instead, Gilgamesh and Enkidu killed the Bull of Heaven. Ishtar, scorned, flew into a rage and cursed Gilgamesh, and the gods decreed that Enkidu must die. After suffering greatly, he died. And Gilgamesh wept over Enkidu:
 ```
 Hear me great ones of Uruk,
 I weep for Enkidu, my friend,
@@ -135,7 +134,7 @@ An evil fate has robbed me.
 ```
 >-- @1972sandars
 
-[^9]: A personification of drought, created by Anu for Ishtar.
+[^8]: A personification of drought, created by Anu for Ishtar. It may also be the Sumerian Gugalanna, the husband of Ereshkigal, sister of Ishtar (Inanna in Sumerian).
 
 Thus faced with his own mortality, Gilgamesh cried in bitterness, 
 > How can I rest, how can I be at peace? Despair is in my heart. What my brother is now, that shall I be when I am dead. 
@@ -151,8 +150,8 @@ But Utnapishtim had little to offer,
 >
 >-- @1972sandars
 
-In the final instance, Gilgamesh was forced to accept his bodily mortality with dignity. But there was a glimmer of hope: Gilgamesh's legacy was inside Uruk, what he built, what he restored. And that was quite something, as he proudly instructed Ur-shanabi, his guide for his journey to Utnapishtim,
-> O Ur-shanabi[^10], climb Uruk's wall and walk back and forth!
+In the final instance, Gilgamesh was forced to accept his bodily mortality with dignity. But there was a glimmer of hope: Gilgamesh's legacy was inside Uruk, what he built, what he restored. And that was quite something, as he proudly instructed Ur-shanabi[^9], his guide for his journey to Utnapishtim,
+> O Ur-shanabi, climb Uruk's wall and walk back and forth!
 > Survey its foundations, examine the brickwork!
 > Were its bricks not fired in an oven!
 > Did the Seven Sages not lay its foundations?
@@ -162,9 +161,9 @@ In the final instance, Gilgamesh was forced to accept his bodily mortality with 
 >
 >-- @2017george
 
-[^10]: The boatman of Utnapishtim, who ferries daily across the waters of death that divide the garden of the sun from the paradise where Utnapishtim lives for ever.
+[^9]: The boatman of Utnapishtim, who ferries daily across the waters of death that divide the garden of the sun from the paradise where Utnapishtim lives for ever.
 
-There is something intimately familiar for anyone who has suffered loss about Gilgamesh's agony over his mortality. His existential *angst* in the face of his own inevitable death. Yet, there is another aspect to his loss of Enkidu, as we learn from his words already quoted above, 
+There is something intimately familiar for anyone who has suffered loss about Gilgamesh's agony over his mortality, his existential *angst* in the face of his own inevitable death. Yet, there is another aspect to his loss of Enkidu, as we learn from his words already quoted above, 
 ```
 I weep for Enkidu, my friend,
 Bitterly moaning like a woman mourning
@@ -186,7 +185,7 @@ In the words of Grayling [@2026grayling],
 
 It is extraordinary that a text so ancient is yet so current.
 
-I'll return to this theme as it points to the heart of questions facing us right now.
+I'll return to this theme as it points to the heart of some of the questions facing us right now.
 
 
 # Introductory remarks about consciousness
@@ -201,7 +200,8 @@ This inner experience that there is something *there*, the awareness, 'cogito, e
 
 One reason why we know a lot about consciousness is that all of us are *aware* of our inner experiences. Since we have, if you like, the 'data' from which to learn more, we can do so. But a note of caution: we have limited access to the consciousness data of others; the available data is mainly from within ourselves. Coming from where I do, the data is *biased*. Indeed, someone, and I don't remember who, talked about *professorial consciousness*, which has nothing to do with actually being a *professor*. It means that those who are inclined to think about these things probably have a certain mindset, further biasing the investigation.
 
-The following are some of the ideas that come to mind:
+The following are some of the observations that might come to mind[^10]:
+[^10]: Let me hasten to say that this is meant to be a *description*, not a *definition*, of consciousness, or perhaps of some of its manifestations.
 
 
 * All current entities that we think of as being conscious, or that we consider to have the potential of being conscious, are 
@@ -234,7 +234,7 @@ Time to turn to the experts.
 
 
 # Philosophers
-I'm not a philosopher, not by training or inclination. If I need to defend the fact that I turn to philosophers, it is that if one reasons only from one's own field of expertise, one will only get to answers that fall within the scope of that expertise. Consciousness seems to be a field that lies outside it, one that remains inaccessible to our present scientific investigations. As @1966sahakian point out, 'the philosopher evaluates all the facts of experience known to man'. This broader perspective helps with intractable problems.
+I'm not a philosopher, not by training or inclination. But if I reason only from my own narrow field of expertise, I only get to answers that fall within the scope of that expertise. Consciousness falls outside it. As @1966sahakian point out, 'the philosopher evaluates all the facts of experience known to man'. This broader perspective is needed for intractable problems.
 
 Not being a philosopher is also quite liberating. I can allow myself to be promiscuous, learn whatever I can from whomever without regard to any specific school of thought. Many have thought and written about consciousness and although some ideas might be less appealing, the different viewpoints seem to illuminate the same complex structure from different angles. Each viewpoint with something different to offer. 
 
@@ -561,7 +561,7 @@ As to whether AI has already developed consciousness, or has the potential to do
 At the same time, it would be remiss of me not to at least say something about where we are heading, keeping in mind *Que sais-je?*
 In the process I'll try to stay close to what has come before. For a fuller treatment see, for example, @2026grayling.
 
-# A peek into the future
+# Into the future
 
 I started with Geoffrey Hinton; let's pick him up again in an interview with [The Guardian](https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai) [@2026ahinton],
 > It might be that we would have been better off never developing it.
@@ -667,17 +667,17 @@ We should take Anthropic at their word when they say that AI without 'appropriat
 It has an obverse:
 > Anything that *can* be done will *not* be done if it brings disadvantage to anyone who can stop it.
 
-It is not surprising that an AI utopia (something that doesn't exist), or rather a *eutopia* (a good place), is so attractive to many. Our trans-human condition will ensure immunity to cruel diseases and longevity; AI will do all the work and thinking, affording humans perpetual leisure. In short, we'll live the good life without any of our everyday struggles and concerns. Everyone will be rich and healthy, with every need taken care of. 
-Compassion, care and empathy will no longer be necessary for the simple reason that no one will need them. If Solms is right, in this eutopia there will be no uncertainty, therefore no need for consciousness, no need for *Ubuntu*: "I am, because you are". This is zombiehood.
+It is not surprising that an AI utopia (something that doesn't exist), or rather a *eutopia* (a good place), is so attractive to many. Our transhuman condition will ensure immunity to cruel diseases and longevity; AI will do all the work and thinking for us, affording humans perpetual leisure. In short, we'll live the good life without any of our everyday struggles and concerns. Everyone will be rich and healthy, with every need taken care of. 
+Compassion, care and empathy will no longer be necessary because no one will need them. In this eutopia there will be no uncertainty and therefore, if Solms is right, no need for consciousness, no need for *Ubuntu*: "I am, because you are". This is zombiehood. 
 
-True, this is far-fetched, but we humans are gullible and dream on without thinking about the price of entry into this paradise. Isaacson raised something of our moral and ethical dilemma, further expanded by Ursula K. Le Guin in her excoriating short story “The Ones Who Walk Away from Omelas” (reprinted in @2016leguin). 
+True, this is extreme, but in the headlong rush towards AGI and a world dominated by it, one should think about the price of entry into this paradise. How we think about it matters. Isaacson raised something of our moral and ethical dilemma, further expanded by Ursula K. Le Guin in her excoriating short story “The Ones Who Walk Away from Omelas” (reprinted in @2016leguin). 
 Perhaps one should be careful what one wishes for. 
 John Carey, in his introduction to *The Faber Book of Utopias*, is quoted by Grayling [@2026grayling]:
-> The aim of all utopias, to a greater or lesser extent, is to eliminate real people. Even if it is not a conscious aim, it is an 
-> inevitable result of their good intentions. In a utopia real people cannot exist, for the very obvious reason that real people 
-> are what constitute the world that we know, and it is that world that every utopia is designed to replace.
+> The aim of all utopias, to a greater or lesser extent, is to eliminate real people. Even if it is not a conscious aim, it is 
+> an inevitable result of their good intentions. In a utopia real people cannot exist, for the very obvious reason that real 
+> people are what constitute the world that we know, and it is that world that every utopia is designed to replace.
 
-When does it become a life not worth living? Recall Hinton's words: "It might be that we would have been better off never developing it."
+Hinton's "It might be that we would have been better off never developing it" might turn out to be a prescient warning.
 
 :::{pull-quote}
 Of what use is a new treatment for cancer if the remaining scraps of humanity are living in an A.I.-generated wasteland?
