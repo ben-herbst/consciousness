@@ -588,6 +588,17 @@ with consciousness comes moral status, the potential for suffering and, perhaps,
 :::
 Consciousness means a sense of *self*, a self that needs to be protected and pampered with all the formidable resources available to selves whose powers far exceed those of humans. Have we any reason to believe that their morality will exceed that of their creators?
 
+Even so, there are an increasing number of calls to take AI welfare seriously, not necessarily because AI consciousness is imminent, but because the substantial uncertainty directs us to start thinking about it.
+> To be clear, our argument in this
+> report is not that AI systems definitely are — or will be — conscious, robustly
+> agentic, or otherwise morally significant. Instead, our argument is that there is
+> substantial uncertainty about these possibilities, and so we need to improve our
+> understanding of AI welfare and our ability to make wise decisions about this
+> issue. Otherwise there is a significant risk that we will mishandle decisions about
+> AI welfare, mistakenly harming AI systems that matter morally and/or mistakenly caring for AI systems that do not.
+>
+>-- @2024long 
+
 In a research document of April 2025 entitled [Exploring model welfare](https://www.anthropic.com/research/exploring-model-welfare), Anthropic describes an initiative for looking into *model welfare*, 
 > Should we be concerned about model welfare, too?
 > 
