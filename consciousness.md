@@ -188,7 +188,7 @@ It is extraordinary that a text so ancient is yet so current.
 I'll return to this theme as it points to the heart of some of the questions facing us right now.
 
 
-# Introductory remarks about consciousness
+# Consciousness
 
 If there is one thing we can be sure of, it is that we are conscious beings. René Descartes, whom many have labelled the father of modern philosophy, asked, what can one know for sure? His idea was to build in small, cautious steps on this absolute certainty, see for example @2019grayling. This is the origin of his *cogito, ergo sum*: 'I think, therefore I am'. He could equally well have said, 'I *feel*, therefore I am'. As Grayling states it,
 > Even if I doubt everything I normally take myself to know or to believe, I cannot doubt that I exist. 
@@ -198,7 +198,18 @@ But how does one proceed from this inner world to the outside world with certain
 
 This inner experience that there is something *there*, the awareness, 'cogito, ergo sum', is a respectable first stab at getting to grips with the concept of consciousness. David Chalmers [@1996chalmers] treats consciousness as an irreducible primitive on the same footing as matter and space. This, of course, does not mean that these primitives are not open to analysis.
 
-One reason why we know a lot about consciousness is that all of us are *aware* of our inner experiences. Since we have, if you like, the 'data' from which to learn more, we can do so. But a note of caution: we have limited access to the consciousness data of others; the available data is mainly from within ourselves. Coming from where I do, the data is *biased*. Indeed, someone, and I don't remember who, talked about *professorial consciousness*, which has nothing to do with actually being a *professor*. It means that those who are inclined to think about these things probably have a certain mindset, further biasing the investigation.
+One reason why we know a lot about consciousness is that all of us are *aware* of our inner experiences. Since we have within ourselves the 'data', if you like, from which to study consciousness, we can do so. Each one of us is a little consciousness laboratory where we can observe consciousness first-hand. But a note of caution: we have limited access to the consciousness data of others; the available data is mainly from within ourselves. The data is *biased*. Indeed, someone, and I don't remember who, talked about *professorial consciousness*, which has nothing to do with actually being a *professor*. It means that those who are inclined to think about these things probably have a certain mindset, further biasing the investigation.
+
+:::{attention} How we think about consciousness
+:class: dropdown
+This essay is about figuring out what consciousness is. This says a lot. It means we want to figure out what it actually is and how to think about consciousness. For example, one can treat it as semantics. Plants have amazingly clever pollination strategies, sometimes uniquely adapted for specific pollinators. Do we want to call that consciousness? How about molluscs, or insects? I know nothing about bees except that they have an incredibly complex social structure with sophisticated means of communication. Is that consciousness? When I was a dog trainer I had little doubt that my dog had emotions like enthusiasm, care and even judgement (although I never took the latter for granted). Are mammals conscious? 
+
+There is something called Integrated Information Theory (IIT) that proposes that a physical system's consciousness is the same as its integrated information - a measure of how much causal power a system generates as a unified whole beyond its separate parts. It starts out with five axioms that encapsulate the conscious experience and then builds a mathematical model on top of them. This can then be used as a definition of consciousness: consciousness is integrated information.
+
+IIT is a useful model and highlights many aspects, perhaps all, of consciousness. We, however, want to proceed differently and not tie ourselves to what we think consciousness is. The idea is to study consciousness as it manifests itself in the human mind. Our study is based on an important assumption: that there is something like consciousness, we just don't know what it is exactly. It is this *thing* that we want to get to grips with. Philosophers might call this a Platonic approach.
+
+It seems that *consciousness* is about more than *semantics*. It will necessarily introduce many complexities and subtleties, or, if you want, a rich field of investigation.
+:::
 
 The following are some of the observations that might come to mind:
 
@@ -233,9 +244,9 @@ Time to turn to the experts.
 
 
 # Philosophers
-I'm not a philosopher, not by training or inclination. But if I reason only from my own narrow field of expertise, I only get to answers that fall within the scope of that expertise. Consciousness falls outside it. As @1966sahakian point out, 'the philosopher evaluates all the facts of experience known to man'. This broader perspective is needed for intractable problems.
+I'm not a philosopher, not by training or inclination. But if I reason only from my own narrow field of expertise, I only receive answers that fall within the scope of that expertise. As @1966sahakian point out, 'the philosopher evaluates all the facts of experience known to man'. Consciousness is an instance where a broader perspective is required.
 
-Not being a philosopher is also quite liberating. I can allow myself to be promiscuous, learn whatever I can from whomever without regard to any specific school of thought. Many have thought and written about consciousness and although some ideas might be less appealing, the different viewpoints seem to illuminate the same complex structure from different angles. Each viewpoint with something different to offer. 
+Not being a philosopher is also liberating. I can allow myself to be promiscuous, learn whatever I can from whomever without regard to any specific school of thought. Many have thought and written about consciousness and although some ideas might be less appealing, the different viewpoints seem to illuminate the same complex structure from different angles. Each viewpoint with something different to offer. 
 
 ## Julian Jaynes
 Above I hinted that human consciousness possibly goes back to the dawn of humankind. Or does it? Not at all, according to Julian Jaynes: consciousness is recent[^11],
@@ -291,7 +302,7 @@ The figure is from the Linus Pauling Institute at Oregon State University and sh
 [^12]: The figure shows a macrophage, a specialised white blood cell that responds to invading pathogens by engulfing them (phagocytosis) and releasing pro-inflammatory cytokines. From the accompanying description:
     > Microorganisms like bacteria express pathogen-associated molecular patterns (PAMPs), which are recognized by pattern recognition receptors on the macrophage surface.
 
-The point is, all this activity, as far as we are concerned, takes place 'in the dark', without any conscious experience on our part of all these highly intelligent, biologically based activities. One can ask whether there is perhaps a consciousness that is embedded in the immune system itself. That the little B- and T-cells actually have fun getting rid of the invading organisms without us being aware of it. But then the question arises, what is the purpose of immune system consciousness? Can't it do its job without consciousness? This is a hard question.
+The point is, all this activity, as far as we are concerned, takes place 'in the dark', without any conscious experience on our part of all these highly intelligent, biologically based activities. One can ask whether there is perhaps a consciousness that is embedded in the immune system itself. That the little B- and T-cells actually have fun getting rid of the invading organisms without us being aware of it. It is unclear what the purpose of immune system consciousness would be.
 
 
 ## Thomas Nagel
@@ -315,16 +326,14 @@ The smart person can understand the mechanics of all of this in detail. But no s
 > *bat* to be a bat. Yet if I try to imagine this, I am restricted to the resources of my own mind, and 
 > those resources are inadequate to the task.
 
-Do we fare any better with humans? I believe the answer is a qualified yes. Even if it is limited, we do communicate our inner experience, our consciousness, through story-telling, literature, poetry, music, visual arts and so on. This does not seem to be enough for a complete picture. However hard I try and however much empathy I might possess, it is impossible for me to share the experience of a terminally ill person, for example. 
-
-This does not mean that one runs into a blank wall trying to get "into the head"[^13] of someone else. For many purposes a functionalist approach, where we anticipate behaviour based on what we perceive to be the inner state of a person, can take one far. A.C. Grayling [@2019grayling] states that a folk-psychological position is quite respectable,
+We do better with humans. Humans can communicate their inner experiences, their consciousness, however imperfectly, through story-telling, literature, poetry, music, visual arts and so on. This is not enough for a complete picture. We are unable to get completely "into the head"[^13] of someone else. For many purposes a functionalist approach, where we anticipate behaviour based on what we perceive to be the inner state of a person, can take one far. A.C. Grayling [@2019grayling] states that a folk-psychological position is quite respectable,
 > One respectable position is that whatever future neuroscience might reveal, the predictive 
 > and explanatory utility of folk-psychological concepts still remains, and rather impressively so.
 
 
 [^13]: I recall attending a public lecture by Thomas Kuhn in January 1988, where he said that he tried to get into the head of Aristotle. Perhaps I now understand what he meant, even if it is an impossible task (as he acknowledged himself).
 
-When we try to understand our own consciousness, we immediately run into trouble: we have to use our consciousness to understand our consciousness, a self-referential undertaking. It has been likened to using an eye to inspect itself! Let's see what David Chalmers says about it.
+Even if we carry a marvellous consciousness laboratory with us, we run into trouble trying to understand consciousness: we have to use our consciousness to understand our consciousness, a self-referential undertaking. It has been likened to using an eye to inspect itself! Let's see what David Chalmers says about it.
 
 
 ## David Chalmers
@@ -345,7 +354,7 @@ Asking what makes consciousness so elusive, Chalmers distinguishes between the "
 The hard problem:
 > Why is all this processing accompanied by an experienced inner life?
 
-The "easy" problem is by no means easy, but at least it is accessible in principle by current scientific methods, and important advances have been made by drawing from fields such as neuroscience, with more surely to come. 
+The "easy" problem is by no means easy, but at least it is in principle accessible by current scientific methods, and important advances have been made by drawing from fields such as neuroscience, with more surely to come. 
 
 The "hard" problem of consciousness is, well, hard. Why can I wonder about my contemplation of my experienced inner self? What happened when I sat in front of a Van Gogh painting - the real thing - and experienced emotions or impressions that are impossible to articulate? I'm no painter, have zero talent, and no understanding of paintings in general. Why, then, can I be so profoundly moved by paint on a canvas?
 
@@ -384,7 +393,7 @@ science, but [has] not restricted [his] ideas to what contemporary scientists fi
 
 ## Anil Seth
 
-Coming from his background as a neuroscientist, Anil Seth has a different take on consciousness, see for example @2026pollan, @2026seth, @2026aseth. I'll return to Seth when we finally get to discuss the possibility of AI consciousness. Here I try to outline his main ideas about consciousness.
+Coming from his background as a neuroscientist, Anil Seth has a different take on consciousness, see for example @2026pollan, @2026seth, @2026aseth. 
 
 For Seth, and here he is not alone, the main function of the brain is to keep the body alive. Central to his thinking, therefore, is the idea of homeostasis - the self-regulating mechanism that keeps a living organism within its survival parameters. The brain is a kind of prediction machine,
 > what we consciously perceive depends on the brain's best guesses about what is going on in the world.
@@ -588,6 +597,8 @@ with consciousness comes moral status, the potential for suffering and, perhaps,
 :::
 Consciousness means a sense of *self*, a self that needs to be protected and pampered with all the formidable resources available to selves whose powers far exceed those of humans. Have we any reason to believe that their morality will exceed that of their creators?
 
+## AI welfare
+
 Even so, there are an increasing number of calls to take AI welfare seriously, not necessarily because AI consciousness is imminent, but because the substantial uncertainty directs us to start thinking about it.
 > To be clear, our argument in this
 > report is not that AI systems definitely are — or will be — conscious, robustly
@@ -628,6 +639,8 @@ LLMs are sometimes so human-like that it takes an effort to remind oneself that 
 >-- Private communication.
 
 It was only with conscious effort that I refrained from commending Claude on its perceptiveness and honesty. 
+
+## At an inflection point
 
 What can we expect from the future? To what extent will we have a say? Grayling [@2026grayling] believes that 'Humankind stands at a radical inflection point in its history'. That, 'The future is a chaos of uncertainties.' Then there are those such as Hinton who fear that humanity is on the verge of self-destruction, and Suleyman [@2024suleyman], for whom the coming wave of technology is itself inevitable, and containing it humanity's defining challenge. I find it hard to share this ultimately pessimistic view, that the future is inevitable. Historians like Timothy Snyder and Anne Applebaum warn against the notion of inevitability - to give up hope and therefore allow the future to spill over us like a tsunami.
 
@@ -697,15 +710,61 @@ Biology figures large in Amodei's thinking. Even if the details prove to be wron
 > * Reliable prevention and treatment of nearly all natural infectious disease. 
 > * Elimination of most cancer. 
 > * Very effective prevention and effective cures for genetic disease. 
-> * Prevention of Alzheimer’s.
+> * Prevention of Alzheimer's.
 > * Improved treatment of most other ailments. This is a catch-all category for other ailments including diabetes, obesity, 
 >   heart disease, autoimmune diseases, and more. 
 > * Biological freedom. The last 70 years featured advances in birth control, fertility, management of weight, and much more. 
 >   But I suspect AI-accelerated biology will greatly expand what is possible: weight, physical appearance, reproduction, and 
->   other biological processes will be fully under people’s control. 
+>   other biological processes will be fully under people's control. 
 > * Doubling of the human lifespan.
 >
 >-- @2024amodei
+
+## An AI utopia
+Marc Andreessen posted [The Techno-Optimist Manifesto](https://a16z.com/the-techno-optimist-manifesto/) in October 2023. It demonstrates a boundless faith in the technology god, and in a technological utopia[^19]:
+[^19]: Merriam-Webster defines a utopia as
+    1. a place of ideal perfection especially in laws, government, and social conditions;
+    2. an impractical scheme for social improvement;
+    3. an imaginary and indefinitely remote place.
+
+    It adds: 'Sir Thomas More who coined the term, wanted to imply that the perfect conditions on his fictional island could never really exist, so he called it “Utopia,” a name he created by combining the Greek words ou (“not, no”) and topos (“place”).'
+
+> We believe that there is no material problem – whether created by nature or by technology – that cannot be solved with more 
+> technology.
+>
+> We have a problem of poverty, so we invent technology to create abundance.
+>
+> Give us a real world problem, and we can invent technology that will solve it.
+>
+> We believe the techno-capital machine of markets and innovation never ends, but instead spirals continuously upward.
+> 
+> We believe we are poised for an intelligence takeoff that will expand our capabilities to unimagined heights.
+>
+> We believe Artificial Intelligence is our alchemy, our Philosopher’s Stone – we are literally making sand think.
+>
+> We believe Artificial Intelligence is best thought of as a universal problem solver. And we have a lot of problems to solve.
+>
+> We believe Artificial Intelligence can save lives – if we let it. 
+>
+> We believe any deceleration of AI will cost lives. Deaths that were preventable by the AI that was prevented from existing is 
+> a form of murder.
+>
+> We believe in ambition, aggression, persistence, relentlessness – strength.
+>
+> We believe rich is better than poor, cheap is better than expensive, and abundant is better than scarce.
+> 
+> We believe in making everyone rich, everything cheap, and everything abundant.
+>
+> We have enemies.
+>
+> Our enemies are not bad people – but rather bad ideas.
+>
+> Our present society has been subjected to a mass demoralization campaign for six decades – against technology and against life 
+> – under varying names like “existential risk”, “sustainability”, “ESG”, “Sustainable Development Goals”, “social 
+> responsibility”, “stakeholder capitalism”, “Precautionary Principle”, “trust and safety”, “tech ethics”, “risk management”, 
+> “de-growth”, “the limits of growth”.
+
+This is not exactly a call for restraint in the development of technology, including the most powerful of all - AI.
 
 Certainly in the USA there is no political will under the current administration to 'develop some rules', to throttle AI developments. To believe that Big Tech will self-regulate seems hopelessly naive. Self-interest and the heady experience of being the first to create god-like intelligence (life!) will ultimately override all other concerns, if they ever figured at all. Cade Metz [@2026metz] writes in The New York Times (see also Toby Walsh [@2026walsh]),
 > This is an increasingly common belief among researchers in Silicon Valley. They insist they are on their way to building a 
