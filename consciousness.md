@@ -1,9 +1,10 @@
 ---
 title: Notes on AI consciousness
 abstract: |
-  Has AI achieved consciousness? Geoffrey Hinton replies with an adamant "absolutely". Others are less sure. The question, however, is legitimate and deserves further scrutiny. 
+  Has AI achieved consciousness? Geoffrey Hinton has no doubt that it is already conscious. Others are less sure. The question, however, is legitimate and deserves further scrutiny.
+
+  If we believe that AI is conscious, even if it is not, it raises the thorny issue of AI *rights*, as we'll see. At the end I also give an indication of what some expect of an AI future.
   
-  I'll try to motivate why it is hard to come up with a definitive answer. 
 ---
 
 # Preamble
@@ -796,6 +797,8 @@ Hinton's "It might be that we would have been better off never developing it" mi
 Of what use is a new treatment for cancer if the remaining scraps of humanity are living in an A.I.-generated wasteland?
 :::
 >-- @2026french
+
+*Que sais-je?*
 
 
 
