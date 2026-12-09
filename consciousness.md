@@ -423,6 +423,146 @@ All of this, argues Seth,
 
 Seth therefore argues that consciousness is tightly coupled with biological matter, the 'material basis'.
 
+## Thomas Metzinger
+
+Earlier I described Nagel's hugely influential account of consciousness. Not so fast, says Thomas Metzinger [@2024metzinger]. At first glance, Nagel's "what it is like to be something" seems totally plausible, until one digs a bit deeper:
+> To this day, the idea seems highly intuitive to many - “Yes, it is like something to
+> be conscious!” - but the more we think about it, the more we find that we don't really
+> know what this mysterious “what it is like” really refers to.
+>
+>-- @2024metzinger
+
+As reported by Metzinger, Francis Crick denied that consciousness is a philosophical problem:
+> “Listen, Thomas,” [Crick] said, “you guys have had more than two millennia to solve
+> this problem, you've made a mess of it, and you have a really bad track record. If you
+> want to make a contribution as a philosopher, it would be best if you simply shut up.
+> Consciousness is not a philosophical problem anymore, but a neuroscientific one, and
+> we are going to crack it within the next two decades.”
+>
+> “That would be fine, Francis, I am all for it – after all, this is why, five years ago, we
+> founded the Association for the Scientific Study of Consciousness!” I replied. “But tell
+> me one thing: What exactly is it that you would like to explain?”
+>
+>-- @2024metzinger
+
+Good question: what is this thing we want to explain?
+
+For one thing, Metzinger is ready to step away from the idea that consciousness is a *subjective* experience.
+> As a matter of fact, we now have accumulating empirical evidence from a range of sources that 
+> consciousness can be entirely dissociated from egoic self-awareness; I claim that it can even exist
+> without an experiential first-person perspective. In this sense, consciousness may not
+> be a subjective phenomenon at all.
+> 
+>-- @2024metzinger
+
+Let's see if we can follow Metzinger's thinking.
+
+His starting point is that there is something like a Minimal Phenomenal Experience (MPE). For him this is the simplest form of consciousness, lacking "time representation; self-location in a
+spatial frame of reference; the experience of ownership, agency, and autobiographical
+self-awareness; and a phenomenally experienced first-person perspective." These, including the "subjective center of experience created by egoic self-awareness", "are all nonnecessary features of consciousness".
+
+:::{pull-quote}
+If there is an essence, they are not part of it.
+:::
+>-- @2024metzinger
+
+Unusually for a philosopher, Metzinger is collecting empirical evidence for MPE, as it manifests itself in meditation and the use of psychedelic drugs:
+> it is time to make a fresh start and finally take
+> the phenomenology of pure consciousness or pure awareness in meditation seriously - for
+> example, by using it as an empirical entry point for rigorous scientific research on
+> consciousness.
+>
+>-- @2024metzinger
+
+He makes the point that all of us can "look at the simplicity [of MPE] from the inside, as a practitioner of meditation", to experience "pure consciousness". He describes it as a state in which "all other forms of perceptual experience have temporarily disappeared".
+> In these cases, it is a single, stand-alone feature - the only feature that can later be reported. It cannot be
+> reported while it takes place, a fact that we may refer to as “concurrent ineffability.” I
+> call such episodes, involving nothing other than pure awareness itself, “full-absorption
+> episodes.” 
+>
+> […] the phenomenology of pure awareness is rich and subtle and it is extremely difficult to do justice to it in words.
+> This type of conscious experience has great beauty and depth; it is context-sensitive and very finely
+> nuanced; and most of all, it has a strong quality of ineffability.
+>
+>-- @2024metzinger
+
+Particularly relevant to our present interest is his observation:
+> Today, the pure-awareness experience occurs (as far as we know) only in living, embodied beings
+> like ourselves, in biological creatures that are socially situated and have conditioned
+> emotional responses, as well as many cognitive biases unconsciously affecting belief
+> formation, reasoning, and behavior.
+>
+>-- @2024metzinger
+
+The pure-awareness experience obviously cannot be the whole story. One has to put in an effort to reach this state of ego dissolution without 'egoic self-awareness', when 'all other forms of perceptual experience have temporarily disappeared'. This is a singular mode of conscious experience:
+> Being fully absorbed into pure awareness is a mode of conscious experience all its own,
+> creating a global state dominated by one single experiential quality.
+>
+>-- @2024metzinger
+
+What happens when our self-awareness comes flooding back? Where does that fit into the picture? Pollan describes it as follows:
+> Consciousness thus begins with this wide-open aperture in which "the world appears," but with the arrival of memory, it soon
+> contracts into a subjective point of view and, eventually, for better or worse, into a self.
+>
+>-- @2026pollan
+
+But how does this work? Metzinger worked out the details in @2009metzinger. He explains that it is based on a phenomenal self-model (PSM), the 'conscious *model* of the organism as a whole that is activated by the brain'. First off, he calls it
+:::{pull-quote}
+The PSM of *Homo sapiens* is probably one of nature's best inventions.
+:::
+>-- @2009metzinger
+
+It is worth quoting Metzinger at length:
+> It is an efficient way to allow a biological organism to consciously
+> conceive of itself (and others) as a whole. Thus it enables the organism
+> to interact with its internal world as well as with the external environment in an intelligent and holistic manner. Most 
+> animals are conscious
+> to one degree or another, but their PSM is not the same as ours. Our
+> evolved type of conscious self-model is unique to the human brain, in
+> that by representing the process of representation itself, we can catch
+> ourselves - as Antonio Damasio would call it - in the act of knowing. We
+> mentally represent ourselves as representational systems, in phenomenological real-time. 
+> This ability turned us into thinkers of thoughts and
+> readers of minds, and it allowed biological evolution to explode into cultural evolution. 
+> The Ego is an extremely useful instrument - one that has helped us understand one another through empathy and mindreading. 
+> Finally, by allowing us to externalize our minds through cooperation and culture, 
+> the Ego has enabled us to form complex societies.
+>
+>-- @2009metzinger
+
+Metzinger argues that our senses developed for a specific reason: to keep us alive, not to depict the richness of reality 'in all its unfathomable depth'.
+> What we see and hear, or what we feel and smell and taste, is only a small fraction of what actually exists out there.
+> Our conscious model of reality is a low dimensional projection of the inconceivably richer physical reality 
+> surrounding and sustaining us.
+>
+>-- @2009metzinger
+
+:::{pull-quote}
+Whenever our brains successfully pursue the ingenious strategy of
+creating a unified and dynamic inner portrait of reality, we become conscious.
+:::
+>-- @2009metzinger
+
+Metzinger describes our internal models beautifully:
+> The conscious brain is a biological machine - a reality engine - that
+> purports to tell us what exists and what doesn't. It is unsettling to
+> discover that there are no colors out there in front of your eyes. The
+> apricot-pink of the setting sun is not a property of the evening sky; it is a
+> property of the internal model of the evening sky, a model created by
+> your brain. The evening sky is colorless. The world is not inhabited by
+> colored objects at all. It is just as your physics teacher in high school told
+> you: Out there, in front of your eyes, there is just an ocean of
+> electromagnetic radiation, a wild and raging mixture of different wavelengths.
+> Most of them are invisible to you and can never become part of your
+> conscious model of reality. What is really happening is that the visual
+> system in your brain is drilling a tunnel through this inconceivably rich
+> physical environment and in the process is painting the tunnel walls in
+> various shades of color. Phenomenal color. Appearance. For your
+> conscious eyes only.
+>
+>-- @2009metzinger
+
+
 
 # Physicalism[^16]
 [^16]: The discussion in this section is based on @2019grayling.
@@ -563,7 +703,19 @@ From *Thomas Nagel* we learn that an entity is conscious if there is something i
 
 *Anil Seth* argues that mind and brain are tightly, inextricably connected, leading to his conclusion that biology forms a necessary substrate for consciousness.
 
+*Thomas Metzinger* starts from a Minimal Phenomenal Experience, such as in deep meditation, where the ego, the 'I', disappears. This removes the whole issue of subjectivity.
+> […] adopting the minimal model approach dissolves the
+> problem of subjectivity for the science of consciousness, helping us understand that
+> the “first-person perspective” really is a surface phenomenon.
+>
+>-- @2024metzinger
+
+We arise from this dissolved inner state when our brains successfully create a 'unified and dynamic inner portrait of reality'.
+
 *Mark Solms* theorises that consciousness arises to deal with uncertainty: by reducing uncertainty, it restores homeostasis. The conclusion seems to be that any self-organising system, including humans, that does not encounter uncertainty has no need for consciousness.
+
+
+
 
 Is there something it is like to be an AI? Is it conscious? Unlikely, but with Michel de Montaigne I can only claim, *Que sais-je?* ("What do I know?")
 
@@ -799,10 +951,4 @@ Of what use is a new treatment for cancer if the remaining scraps of humanity ar
 >-- @2026french
 
 *Que sais-je?*
-
-
-
-
-
-
 
