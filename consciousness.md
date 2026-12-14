@@ -9,6 +9,8 @@ abstract: |
 
 # Preamble
 
+*Updated: 14 December 2026*
+
 The reader is forgiven if he/she expects a definite answer, "yes" or "no", to this question. In that case, expect to be disappointed with "What do I know?"
 
 [Geoffrey Hinton](https://futurism.com/artificial-intelligence/nobel-scientist-geoffrey-hinton-ai-conscious-toast) was quoted as saying,
@@ -466,7 +468,8 @@ If there is an essence, they are not part of it.
 :::
 >-- @2024metzinger
 
-Unusually for a philosopher, Metzinger is collecting empirical evidence for MPE, as it manifests itself in meditation and the use of psychedelic drugs:
+Unusually for a philosopher, Metzinger is collecting empirical evidence for MPE as it manifests itself in meditation and the use of psychedelic drugs (for a popular account, see Webb Wright [@2026wright]):
+
 > it is time to make a fresh start and finally take
 > the phenomenology of pure consciousness or pure awareness in meditation seriously - for
 > example, by using it as an empirical entry point for rigorous scientific research on
@@ -562,7 +565,7 @@ Metzinger describes our internal models beautifully:
 >
 >-- @2009metzinger
 
-
+As with the other philosophers, it is impossible to give a full account of Metzinger's ideas here; for that, consult his books [@2009metzinger; @2024metzinger].
 
 # Physicalism[^16]
 [^16]: The discussion in this section is based on @2019grayling.
@@ -670,6 +673,19 @@ The brain is not a Turing machine made of meat.
 :::
 >
 >-- @2026seth
+
+## Thomas Metzinger
+
+> We may soon have a functionalist theory of consciousness, but this
+> doesn’t mean we will also be able to implement the functions this theory
+> describes on a nonbiological carrier system. Artificial consciousness is
+> not so much a theoretical problem in philosophy of mind as a
+> technological challenge; the devil is in the details. The real problem lies in
+> developing a non-neural kind of hardware with the right causal powers:
+> Even a simplistic, minimal form of “synthetic phenomenology” may be
+> hard to achieve—and for purely technical reasons.
+>
+>-- @2009metzinger
 
 ## Mark Solms
 
@@ -873,14 +889,48 @@ Biology figures large in Amodei's thinking. Even if the details prove to be wron
 >
 >-- @2024amodei
 
-## An AI utopia
-Marc Andreessen posted [The Techno-Optimist Manifesto](https://a16z.com/the-techno-optimist-manifesto/) in October 2023. It demonstrates a boundless faith in the technology god, and in a technological utopia[^19]:
-[^19]: Merriam-Webster defines a utopia as
-    1. a place of ideal perfection especially in laws, government, and social conditions;
-    2. an impractical scheme for social improvement;
-    3. an imaginary and indefinitely remote place.
 
-    It adds: 'Sir Thomas More who coined the term, wanted to imply that the perfect conditions on his fictional island could never really exist, so he called it “Utopia,” a name he created by combining the Greek words ou (“not, no”) and topos (“place”).'
+
+## An AI utopia?
+
+Is it only me that finds the Anthropic prospectus a little odd? On the one hand it points out the possibility of "catastrophic or existential risks to society", on the other hand it tries to raise an obscene amount of funding to develop systems that threaten to do just that:
+> […] as AI systems become more capable, the potential severity of harm from misaligned or misused models increases 
+> correspondingly, and a wide range of stakeholders, including researchers and policymakers, have raised concerns that 
+> sufficiently advanced AI systems could pose catastrophic or existential risks to society if not developed and deployed 
+> responsibly. Our safety-focused approach is designed in part to mitigate such risks, but there can be no assurance that our 
+> efforts will be successful or that the broader AI industry will adopt similar safeguards.
+>
+>-- Anthropic, [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), 2026
+
+Even in the short time since the prospectus appeared in November 2026, ominous signs have developed that point to the real danger of the new powerful systems.
+
+Jill Lepore [@2026lepore], for one, anticipates a dystopia. It is no exaggeration to state that one of her main reasons is that the Big Tech leaders just don't give a damn, despite declarations to the contrary.
+> […] in the name of AI nationalism and national security, it [the White House's 2025 AI Action Plan, @2025whitehouse] called for building data centers on federal land and relieving 
+> all AI infrastructure projects of the burdens of environmental review while also announcing that, with the interest of
+> freedom of speech and expression in mind, all references to "climate change" must be "eliminate[d]" from AI policy documents.
+>
+>-- @2026lepore
+
+In the interest of free speech and expression, free speech must be suppressed. Big Tech is given the freedom to develop its infrastructure, with no regard to the environment. An inconvenient truth like climate change must not be mentioned. All this in the name of national security, while in the meantime huge amounts of money change hands regardless of national security. 
+
+Lepore continues:
+> Revolutionaries have aims and objectives that they state openly and attempt to achieve. What did these corporations seek? 
+> They sought profit and power and resources. As to their stated objectives - giving power to the people, connecting people to
+> one another, liberating people from labor - they never met them. They were less political revolutionaries than they were 
+> religious zealots; they were evangelists: saviors. They had not objectives but missions: ecstasy, redemption, salvation, 
+> eternal life. They would abandon the secular nation-state and Earth itself: they would open the very gates to the heavens.
+>
+>-- @2026lepore
+
+Exaggerated? Perhaps not, or not too much. Lepore is probably one of those behind the "mass demoralization campaign" Marc Andreessen warns about in [The Techno-Optimist Manifesto](https://a16z.com/the-techno-optimist-manifesto/) [@2023andreessen]:
+> Our present society has been subjected to a mass demoralization campaign for six decades – against technology and against life 
+> – under varying names like “existential risk”, “sustainability”, “ESG”, “Sustainable Development Goals”, “social 
+> responsibility”, “stakeholder capitalism”, “Precautionary Principle”, “trust and safety”, “tech ethics”, “risk management”, 
+> “de-growth”, “the limits of growth”.
+>
+>-- @2023andreessen
+
+Andreessen's Manifesto reads like a confession of faith, "We believe …":
 
 > We believe that there is no material problem – whether created by nature or by technology – that cannot be solved with more 
 > technology.
@@ -912,19 +962,18 @@ Marc Andreessen posted [The Techno-Optimist Manifesto](https://a16z.com/the-tech
 >
 > Our enemies are not bad people – but rather bad ideas.
 >
-> Our present society has been subjected to a mass demoralization campaign for six decades – against technology and against life 
-> – under varying names like “existential risk”, “sustainability”, “ESG”, “Sustainable Development Goals”, “social 
-> responsibility”, “stakeholder capitalism”, “Precautionary Principle”, “trust and safety”, “tech ethics”, “risk management”, 
-> “de-growth”, “the limits of growth”.
+>-- @2023andreessen
 
-This is not exactly a call for restraint in the development of technology, including the most powerful of all - AI.
+
+So, the future is unbounded: by "making everyone rich, everything cheap, and everything abundant", all problems will be solved and AI will save lives, if only those pesky humans don't get in the way. This is not a call for restraint in the development of technology, including the most powerful of all - AI.
 
 Certainly in the USA there is no political will under the current administration to 'develop some rules', to throttle AI developments. To believe that Big Tech will self-regulate seems hopelessly naive. Self-interest and the heady experience of being the first to create god-like intelligence (life!) will ultimately override all other concerns, if they ever figured at all. Cade Metz [@2026metz] writes in The New York Times (see also Toby Walsh [@2026walsh]),
 > This is an increasingly common belief among researchers in Silicon Valley. They insist they are on their way to building a 
 > more powerful species — or even a new God.
 >
-> “People are matter-of-factly saying that they are looking to build a machine God,” said Rayan Krishnan, the chief executive of Vals AI, a San Francisco company that tracks the performance of the latest A.I. technologies. “They are not saying that 
-> ironically or in jest. They are saying it as a matter of fact.”
+> “People are matter-of-factly saying that they are looking to build a machine God,” said Rayan Krishnan, the chief 
+> executive of Vals AI, a San Francisco company that tracks the performance of the latest A.I. technologies. “They are not 
+> saying that ironically or in jest. They are saying it as a matter of fact.”
 
 We should take Anthropic at their word when they say that AI without 'appropriate safeguards, oversight, and security measures' could 'pose catastrophic or existential risks to humanity'. Is it even possible to implement 'appropriate safeguards, oversight, and security measures'? I quote Grayling's law [@2026grayling]:
 > Anything that *can* be done *will* be done if it brings advantage to whoever can get it done.
