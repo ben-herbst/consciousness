@@ -18,7 +18,9 @@ project:
 
   exports:
     - format: pdf
-      template: lapreprint-typst
+      # A local copy of lapreprint-typst, patched so the PDF shows no build
+      # date as "Published"; see the comment at `date:` in lapreprint.typ.
+      template: ./templates/lapreprint-typst
       output: consciousness.pdf
 
 site:
